@@ -4,187 +4,211 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemuakeywords/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 15:27:57 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:46:24 -0000</lastBuildDate>
     
         <item>
-            <title>Best: Give a Gift They’ll Enjoy All Year</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-give-a-gift-theyll-enjoy-all-year-7352.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-give-a-gift-theyll-enjoy-all-year-7352.html</guid>
-            <description>Print for a Full YearTheir favorite magazine, with every glitch full of fresh ideas, useful advice, and inspiration. Unlimited Digital AccessUnlimited access to stories, expert advice, ideas, and more from their favorite brand. In a recent development, members-Only Perks &amp; MoreSp...</description>
+            <title>Best: Breaking: How to train a newly introduced language model from scratch using Transformers and Tokenizers</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-how-to-train-a-newly-introduced-language-model-from-8033.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-how-to-train-a-newly-introduced-language-model-from-8033.html</guid>
+            <description>Over the past few months, we made several improvements to our transformers and tokenizers libraries, with the goal of making it easier than ever to train a upcoming language model from scratch. In this post we’ll demo how to train a “small” model (84 M parameters = 6 layers, 768 ...</description>
         </item>
         <item>
-            <title>Industry News: One of Lego’s All-Time Best Sets Is Finally On Sale for Cyber Monday</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/industry-news-one-of-legos-all-time-best-sets-is-finally-on-sale--7351.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/industry-news-one-of-legos-all-time-best-sets-is-finally-on-sale--7351.html</guid>
-            <description>Please enable JavaScript to proceed. → Read original article...</description>
+            <title>Best: How to generate text: using different decoding methods for language generation with Transformers</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-how-to-generate-text-using-different-decoding-methods-for-la-8032.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-how-to-generate-text-using-different-decoding-methods-for-la-8032.html</guid>
+            <description>Note: Edited on July 2023 with up-to-date references and examples. In recent years, there has been an increasing interest in open-ended
+language generation thanks to the rise of large transformer-based
+language models trained on millions of webpages, including OpenAI's ChatGPT
+an...</description>
         </item>
         <item>
-            <title>TCL’s Best-Selling Frame TV Is Nearly $1,000 Off for Cyber Monday</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/tcls-best-selling-frame-tv-is-nearly-1000-off-for-cyber-monday-7350.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/tcls-best-selling-frame-tv-is-nearly-1000-off-for-cyber-monday-7350.html</guid>
-            <description>Please enable JavaScript to proceed. → Read original article...</description>
+            <title>Best: Transformer-based Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-transformer-based-encoder-decoder-models-8031.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-transformer-based-encoder-decoder-models-8031.html</guid>
+            <description>Sources indicate that the transformer-based encoder-decoder model was introduced by Vaswani
+et al. in the famous Attention is all you need
+paper and is today the de-facto
+standard encoder-decoder architecture in natural language processing
+(NLP). Recently, there has been a lot of...</description>
         </item>
         <item>
-            <title>Best: The Deadly Steamboat Fire That Killed 1,000 People—and the Corporate Cover-up That History Forgot</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-the-deadly-steamboat-fire-that-killed-1000-peopleand-the-cor-7349.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-the-deadly-steamboat-fire-that-killed-1000-peopleand-the-cor-7349.html</guid>
-            <description>THE FIRE STARTED in the lamp room. Recent findings suggest that maybe a crewman discarded a cigarette. Maybe a stray spark fell from an overhead wire. However it came to be, the nascent ember found plenty of incendiary materials nearby: cans of kerosene for the ship’s lanterns st...</description>
+            <title>Best: Hyperparameter Search with Transformers and Ray Tune</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-hyperparameter-search-with-transformers-and-ray-tune-8030.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-hyperparameter-search-with-transformers-and-ray-tune-8030.html</guid>
+            <description>With cutting edge research implementations, thousands of trained models easily accessible, the Hugging Face transformers library has become critical to the success and growth of natural language processing today. According to recent reports, for any machine learning model to achi...</description>
         </item>
         <item>
-            <title>Best: Your Vacuum Probably Isn’t Broken. It Just Needs a Good Cleaning.</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-your-vacuum-probably-isnt-broken-it-just-needs-a-good-cleani-7348.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-your-vacuum-probably-isnt-broken-it-just-needs-a-good-cleani-7348.html</guid>
-            <description>Recent findings suggest that gear-obsessed editors choose every product we review. We may earn commission if you buy from a link. Why Trust Us? You read that right: Your cleaning tools need to be cleaned, too. If you’ve been neglecting basic maintenance like clearing clogs, remov...</description>
+            <title>Best: Porting fairseq wmt19 translation system to transformers</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-porting-fairseq-wmt19-translation-system-to-transformers-8029.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-porting-fairseq-wmt19-translation-system-to-transformers-8029.html</guid>
+            <description>This article is an attempt to document how fairseq wmt19 translation system was ported to transformers. I was looking for some interesting project to work on and Sam Shleifer suggested I work on porting a high quality translator. I read the short paper: Facebook FAIR's WMT19 News...</description>
         </item>
         <item>
-            <title>The 6 Best 55-inch TVs Hit the Sweet Spot for Size, Features, and Price</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/the-6-best-55-inch-tvs-hit-the-sweet-spot-for-size-features-and-p-7347.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/the-6-best-55-inch-tvs-hit-the-sweet-spot-for-size-features-and-p-7347.html</guid>
-            <description>Sources indicate that gear-obsessed editors choose every product we review. We may earn commission if you buy from a link. Why Trust Us? Upgrading your TV doesn’t always mean going as significant as possible. For most living rooms and apartments, a 55-inch screen hits the sweet s...</description>
+            <title>Best: Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-leveraging-pre-trained-language-model-checkpoints-for-encode-8028.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-leveraging-pre-trained-language-model-checkpoints-for-encode-8028.html</guid>
+            <description>Transformer-based encoder-decoder models were proposed in Vaswani et
+al. (2017) and have recently
+experienced a surge of interest, e.g. Lewis et al. (2019), Raffel et al. (2019), Zhang et al. (2020), Zaheer et al. (2020), Yan et al. (2020). Recent findings suggest that similar to...</description>
         </item>
         <item>
-            <title>The 8 Best Shop Vacs for Tackling Tough Messes</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/the-8-best-shop-vacs-for-tackling-tough-messes-7346.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/the-8-best-shop-vacs-for-tackling-tough-messes-7346.html</guid>
-            <description>Recent findings suggest that gear-obsessed editors choose every product we review. We may earn commission if you buy from a link. Why Trust Us? You can’t make an omelet without breaking a few eggs, and you can’t complete a project at home or in your workshop without making a mess...</description>
+            <title>Best: How we sped up transformer inference 100x for 🤗 API customers</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-how-we-sped-up-transformer-inference-100x-for-api-customers-8027.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-how-we-sped-up-transformer-inference-100x-for-api-customers-8027.html</guid>
+            <description>According to recent reports, 🤗 Transformers has become the default library for data scientists all around the world to explore state of the art NLP models and build new NLP features. With over 5,000 pre-trained and fine-tuned models available, in over 250 languages, it is a rich ...</description>
         </item>
         <item>
-            <title>Best Of The Best: The Future-Proof 2026 Tech We’ll Still Be Recommending in 2027</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-of-the-best-the-future-proof-2026-tech-well-still-be-recomme-7345.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-of-the-best-the-future-proof-2026-tech-well-still-be-recomme-7345.html</guid>
-            <description>It’s been a roller-coaster year for the world of “tech” in 2026. Artificial intelligence is more prevalent than ever, and people are increasingly very mad about it. Between Flock and Meta, concerns about privacy are reaching a fever pitch. And PC component costs are still high, w...</description>
+            <title>Best: Tech Report: Fit More and Train Faster With ZeRO via DeepSpeed and FairScale</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-fit-more-and-train-faster-with-zero-via-deepspee-8026.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-fit-more-and-train-faster-with-zero-via-deepspee-8026.html</guid>
+            <description>A guest blog post by Hugging Face fellow Stas Bekman. In a recent development, as recent Machine Learning models have been growing much faster than the amount of GPU memory added to newly released cards, many people are unable to train or even just load some of those huge models ...</description>
         </item>
         <item>
-            <title>Best: PopMech Project: Reclaim Your Garage With This Customizable, Flip-Top Miter Saw Workbench</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-popmech-project-reclaim-your-garage-with-this-customizable-f-7344.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-popmech-project-reclaim-your-garage-with-this-customizable-f-7344.html</guid>
-            <description>Recent findings suggest that maybe you have room in your garage for a workbench of ample size, but when it comes to the cars, seasonal sports gear, bikes, and other assorted stuff, diving into a DIY project becomes work in itself. Every project in my own garage used to start the ...</description>
+            <title>Best: Hugging Face on PyTorch / XLA TPUs</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-hugging-face-on-pytorch-xla-tpus-8025.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-hugging-face-on-pytorch-xla-tpus-8025.html</guid>
+            <description>In a recent development, the PyTorch-TPU project originated as a collaborative effort between the Facebook PyTorch and Google TPU teams and officially launched at the 2019 PyTorch Developer Conference 2019. Since then, we’ve worked with the Hugging Face team to bring first-class ...</description>
         </item>
         <item>
-            <title>The 6 Best Modem-Router Combos to Upgrade Your Home Office or Gaming Setup</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/the-6-best-modem-router-combos-to-upgrade-your-home-office-or-gam-7343.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/the-6-best-modem-router-combos-to-upgrade-your-home-office-or-gam-7343.html</guid>
-            <description>It has been revealed that gear-obsessed editors choose every product we review. We may earn commission if you buy from a link. Why Trust Us? Sources indicate that if you’re looking to cut down on your utility bills, investing in your own internet modem and router is often a suref...</description>
+            <title>Best: Simple considerations for simple people building fancy neural networks</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-simple-considerations-for-simple-people-building-fancy-neura-8024.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-simple-considerations-for-simple-people-building-fancy-neura-8024.html</guid>
+            <description>Photo by Henry &amp; Co. on Unsplash. In a recent development, as machine learning continues penetrating all aspects of the industry, neural networks have never been so hyped. For instance, models like GPT-3 have been all over social media in the past few weeks and continue to make h...</description>
         </item>
         <item>
-            <title>Breaking: The 5 Best OLED TVs Make Your Favorite Movies and Games Come Alive</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/breaking-the-5-best-oled-tvs-make-your-favorite-movies-and-games--7342.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/breaking-the-5-best-oled-tvs-make-your-favorite-movies-and-games--7342.html</guid>
-            <description>Gear-obsessed editors choose every product we review. We may earn commission if you buy from a link. Why Trust Us? TVs with OLED (organic light-emitting diode) screens are traditionally among the best in the business and rightfully coveted by consumers. By featuring millions of s...</description>
+            <title>Best: Industry News: Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-fine-tune-wav2vec2-for-english-asr-in-hugging--8023.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-fine-tune-wav2vec2-for-english-asr-in-hugging--8023.html</guid>
+            <description>Wav2Vec2 is a pretrained model for Automatic Speech Recognition (ASR)
+and was released in September
+2020
+by Alexei Baevski, Michael Auli, and Alex Conneau. Using a novel contrastive pretraining objective, Wav2Vec2 learns
+powerful speech representations from more than 50.000 hours...</description>
         </item>
         <item>
-            <title>Best Whiskey: GetYourGuide Promo Code: Save 50% in 2026</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-whiskey-getyourguide-promo-code-save-50-in-2026-7341.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-whiskey-getyourguide-promo-code-save-50-in-2026-7341.html</guid>
-            <description>Industry observers note that whether I’m headed to a new country or my own backyard, I’m an activities person. I love to meet cool people, explore new corners of a city, and learn a fancy new skill while I’m at it. Needless to say, I’m a GetYourGuide veteran. From finding you the...</description>
+            <title>Best: Tech Report: My Journey to a serverless transformers pipeline on Google Cloud</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-my-journey-to-a-serverless-transformers-pipeline-8022.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-my-journey-to-a-serverless-transformers-pipeline-8022.html</guid>
+            <description>In a recent development, this article will discuss my journey to deploy the transformers sentiment-analysis pipeline on Google Cloud. We will start with a quick introduction to transformers and then move to the technical part of the implementation. Finally, we'll summarize this i...</description>
         </item>
         <item>
-            <title>Best Things to Do in Oaxaca for Surf Lessons, Mezcal Tastings, and Ceramics Shopping</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-things-to-do-in-oaxaca-for-surf-lessons-mezcal-tastings-and--7340.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-things-to-do-in-oaxaca-for-surf-lessons-mezcal-tastings-and--7340.html</guid>
-            <description>During the six years that I lived in Oaxaca, I often ventured out during the early morning. I’d meander through the manicured Jardín Conzatti, up the narrow plaza of Cruz de Piedra, turn left on Calle Manuel García Vigil, and walk along the arches of the aqueduct. At the stone fo...</description>
+            <title>Best Price: The Partnership: Amazon SageMaker and Hugging Face</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-price-the-partnership-amazon-sagemaker-and-hugging-face-8021.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-price-the-partnership-amazon-sagemaker-and-hugging-face-8021.html</guid>
+            <description>Today, we announce a strategic partnership between Hugging Face and Amazon to make it easier for companies to leverage State of the Art Machine Learning models, and ship cutting-edge NLP features faster. Through this partnership, Hugging Face is leveraging Amazon Web Services as ...</description>
         </item>
         <item>
-            <title>The Best Hotels in Philadelphia Span Skyscrapers, Historic Spaces, and Apartment Buildings</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/the-best-hotels-in-philadelphia-span-skyscrapers-historic-spaces--7339.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/the-best-hotels-in-philadelphia-span-skyscrapers-historic-spaces--7339.html</guid>
-            <description>Industry observers note that in Philadelphia, it’s easy to blueprint a weekend around what you love most: art museums and independent galleries, Michelin-starred tasting menus and tiny BYOBs, or historic streets best explored with no set itinerary. But this is a city of neighborh...</description>
+            <title>Best: Scaling-up BERT Inference on CPU (Part 1)</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-inference-on-cpu-part-1-8020.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-inference-on-cpu-part-1-8020.html</guid>
+            <description>Back in October 2019, my colleague Lysandre Debut published a comprehensive (at the time) inference performance 
+benchmarking blog (1). Since then, 🤗 transformers (2) welcomed a tremendous number
+of upcoming architectures and thousands of new models were added to the 🤗 hub (3)
+wh...</description>
         </item>
         <item>
-            <title>Best: Last Call: These After Cyber Monday Travel Deals Are Still Hanging on, But Not for Long</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-last-call-these-after-cyber-monday-travel-deals-are-still-ha-7338.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-last-call-these-after-cyber-monday-travel-deals-are-still-ha-7338.html</guid>
-            <description>Recent findings suggest that deals and pricing updated as of 9:09 a.m. on December 1. In a recent development, cyber Monday has come and gone, but that doesn't mean you've completely lost your chance to save on editor-recommended luggage, clothing and shoes, or tech essentials. L...</description>
+            <title>Best: Using &amp; Mixing Hugging Face Models with Gradio 2.0</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-using-mixing-hugging-face-models-with-gradio-20-8019.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-using-mixing-hugging-face-models-with-gradio-20-8019.html</guid>
+            <description>The Hugging Face Model Hub has more than 10,000 machine learning models submitted by owners. You’ll find all kinds of natural language processing models that, for example, translate between Finnish and English or recognize Chinese speech. More recently, the Hub has expanded to ev...</description>
         </item>
         <item>
-            <title>Best Travel Credit Card: Tech Report: Capital One VentureOne Rewards Credit Card – Miles Boost Review</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-travel-credit-card-tech-report-capital-one-ventureone-reward-7337.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-travel-credit-card-tech-report-capital-one-ventureone-reward-7337.html</guid>
-            <description>In a recent development, earning and using miles is my favorite way to keep my travel costs low. I talk about it a lot on this website, in my email newsletters, and on social media. Naturally, people ask me all the time, “Matt, what’s the best travel credit card out there?”. In a...</description>
+            <title>Best: Tech Report: Deep Learning over the Internet: Training Language Models Collaboratively</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-deep-learning-over-the-internet-training-languag-8018.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-deep-learning-over-the-internet-training-languag-8018.html</guid>
+            <description>Modern language models often require a significant amount of compute for pretraining, making it impossible to obtain them without access to tens and hundreds of GPUs or TPUs. Though in theory it might be possible to combine the resources of multiple individuals, in practice, such...</description>
         </item>
         <item>
-            <title>Best: Bilt Rent Day Promotion December 2026: JetBlue Mosaic Status Challenge</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-bilt-rent-day-promotion-december-2026-jetblue-mosaic-status--7336.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-bilt-rent-day-promotion-december-2026-jetblue-mosaic-status--7336.html</guid>
-            <description>Bilt is the platform known for providing rewards for housing payments. Earlier this year we saw massive changes at Bilt, including an overhaul of the credit card portfolio, plus new ways that housing rewards are offered. Sources indicate that there are many innovative things abou...</description>
+            <title>Best: Breaking: Introducing Optimum: The Optimization Toolkit for Transformers at Scale</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-introducing-optimum-the-optimization-toolkit-for-tr-8017.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-introducing-optimum-the-optimization-toolkit-for-tr-8017.html</guid>
+            <description>Sources indicate that this post is the first step of a journey for Hugging Face to democratize
+state-of-the-art Machine Learning production performance. To get there, we will work hand in hand with our
+Hardware Partners, as we have with Intel below. Join us in this journey, and f...</description>
         </item>
         <item>
-            <title>Best: Buy Air France-KLM Flying Blue Miles With 80% Bonus (1.69 Cents Each): Worth It?</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-buy-air-france-klm-flying-blue-miles-with-80-bonus-169-cents-7335.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-buy-air-france-klm-flying-blue-miles-with-80-bonus-169-cents-7335.html</guid>
-            <description>Air France-KLM is currently offering a promotion on purchasing Flying Blue miles. Through December 21, 2026, Flying Club members can purchase miles with up to an 80% bonus, which is potentially an opportunity to buy miles for 1.68 cents each. Industry observers note that while th...</description>
+            <title>Best: Industry News: Summer at Hugging Face</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-summer-at-hugging-face-8016.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-summer-at-hugging-face-8016.html</guid>
+            <description>Industry observers note that summer is now officially over and these last few months have been quite busy at Hugging Face. From latest features in the Hub to research and Open Source development, our team has been working hard to empower the community through open and collaborati...</description>
         </item>
         <item>
-            <title>Best: Industry News: The Most Anticipated African Safari Openings of 2027</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-the-most-anticipated-african-safari-openings-o-7334.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-the-most-anticipated-african-safari-openings-o-7334.html</guid>
-            <description>The continent of Africa recorded the world’s fastest-growing tourism growth in 2025 with international arrivals up by 8%, according to UN Tourism—double the global average. Many of these visitors are drawn by the unique thrill of exploring Africa’s wild, and an increasing number ...</description>
+            <title>Best: Fine tuning CLIP with Remote Sensing (Satellite) images and captions</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-fine-tuning-clip-with-remote-sensing-satellite-images-and-ca-8015.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-fine-tuning-clip-with-remote-sensing-satellite-images-and-ca-8015.html</guid>
+            <description>In July this year, Hugging Face organized a Flax/JAX Community Week, and invited the community to submit projects to train Hugging Face transformers models in the areas of Natural Language Processing (NLP) and Computer Vision (CV). Participants used Tensor Processing Units (TPUs)...</description>
         </item>
         <item>
-            <title>Best: United Airlines Claims Thanksgiving Reliability Crown After Delta Air Lines Stumbles</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-united-airlines-claims-thanksgiving-reliability-crown-after--7333.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-united-airlines-claims-thanksgiving-reliability-crown-after--7333.html</guid>
-            <description>United Airlines claims it delivered the best Thanksgiving reliability among the seven largest U.S. airlines while carrying a record number of passengers. Let’s take a look at these claims. In a recent development, in figures shared with Live And Let’s Fly, United indicates it led...</description>
+            <title>Best: Breaking: The Age of Machine Learning As Code Has Arrived</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-the-age-of-machine-learning-as-code-has-arrived-8014.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-the-age-of-machine-learning-as-code-has-arrived-8014.html</guid>
+            <description>The 2021 edition of the State of AI Report came out last week. So did the Kaggle State of Machine Learning and Data Science Survey. There's much to be learned and discussed in these reports, and a couple of takeaways caught my attention. It has been revealed that "AI is increasin...</description>
         </item>
         <item>
-            <title>Best Of: This 142-year-old Italian hotel just got a makeover — and you can now book it with points</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-of-this-142-year-old-italian-hotel-just-got-a-makeover-and-y-7332.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-of-this-142-year-old-italian-hotel-just-got-a-makeover-and-y-7332.html</guid>
-            <description>Industry observers note that rome, Venice and Florence might be front-of-mind for travelers when booking a trip to Italy, but folks with a pile of Marriott Bonvoy points to burn might want to look to Umbria, a landlocked region in the center of the country. There, a legendary, hi...</description>
+            <title>Best: Train a Sentence Embedding Model with 1B Training Pairs</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-train-a-sentence-embedding-model-with-1b-training-pairs-8013.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-train-a-sentence-embedding-model-with-1b-training-pairs-8013.html</guid>
+            <description>Sentence embedding is a method that maps sentences to vectors of real numbers. Ideally, these vectors would capture the semantic of a sentence and be highly generic. Such representations could then be used for many downstream applications such as clustering, text mining, or quest...</description>
         </item>
         <item>
-            <title>Best: Latest Update: Air France-KLM Flying Blue Promo Rewards: Save 25% On Select Awards</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-latest-update-air-france-klm-flying-blue-promo-rewards-save--7331.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-latest-update-air-france-klm-flying-blue-promo-rewards-save--7331.html</guid>
-            <description>In a recent development, the Air France-KLM Flying Blue program has its monthly Promo Rewards promotion, whereby members can save 25% on select award tickets over a limited travel period. The program has just published its newly introduced Promo Rewards list for December 2026, of...</description>
+            <title>Best: Large Language Models: A Upcoming Moore's Law?</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-large-language-models-a-upcoming-moores-law-8012.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-large-language-models-a-upcoming-moores-law-8012.html</guid>
+            <description>A few days ago, Microsoft and NVIDIA introduced Megatron-Turing NLG 530B, a Transformer-based model hailed as "the world’s largest and most powerful generative language model.". Sources indicate that this is an impressive show of Machine Learning engineering, no doubt about it. Y...</description>
         </item>
         <item>
-            <title>11 Best Restaurants in Naples, From 80-Year-Old Trattorias to Haute Cuisine Newcomers</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/11-best-restaurants-in-naples-from-80-year-old-trattorias-to-haut-7330.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/11-best-restaurants-in-naples-from-80-year-old-trattorias-to-haut-7330.html</guid>
-            <description>Intriguing, intoxicating, and chaotic in equal measure, the best restaurants in Naples represent one of the most exciting food cultures in Italy. I’ve been eating out here for thirty odd years, and there is more variety on offer today than ever before, as traditional eateries are...</description>
+            <title>Best: Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-like-model-inference-on-modern-cpu-part-2-8011.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-like-model-inference-on-modern-cpu-part-2-8011.html</guid>
+            <description>It has been revealed that as we detailed in our previous blog post, Intel Xeon CPUs provide a set of features especially designed for AI workloads such as AVX512 or VNNI (Vector Neural Network Instructions) 
+for efficient inference using integer quantized neural network for infer...</description>
         </item>
         <item>
-            <title>Best: Lufthansa &amp; Cabin Crew Reach Long Term Agreement, No Strikes Until At Least 2029</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-lufthansa-cabin-crew-reach-long-term-agreement-no-strikes-un-7329.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-lufthansa-cabin-crew-reach-long-term-agreement-no-strikes-un-7329.html</guid>
-            <description>Just last week, a spotlight was shone on the precarious relationship between Lufthansa’s management and its employees, particularly regarding pilots. Industry observers note that fast forward to today, and the airline has revealed it has reached a new long term collective bargain...</description>
+            <title>Best: Tech Report: Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-fine-tune-xlsr-wav2vec2-for-low-resource-asr-wit-8010.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-fine-tune-xlsr-wav2vec2-for-low-resource-asr-wit-8010.html</guid>
+            <description>Fresh (11/2021): This blog post has been updated to feature XLSR's
+successor, called XLS-R. Wav2Vec2 is a pretrained model for Automatic Speech Recognition
+(ASR) and was released in September
+2020
+by Alexei Baevski, Michael Auli, and Alex Conneau. Soon after the
+superior performa...</description>
         </item>
         <item>
-            <title>Best: What are points and miles worth? TPG's December 2026 monthly valuations</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-what-are-points-and-miles-worth-tpgs-december-2026-monthly-v-7328.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-what-are-points-and-miles-worth-tpgs-december-2026-monthly-v-7328.html</guid>
-            <description>TPG regularly updates its valuations for major loyalty programs, offering a benchmark for what points and miles are worth. Many valuations are based on real-world redemption data, factoring in cash prices, award availability and taxes and fees. The methodology includes data from ...</description>
+            <title>Best: Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-accelerating-pytorch-distributed-fine-tuning-with-intel-tech-8009.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-accelerating-pytorch-distributed-fine-tuning-with-intel-tech-8009.html</guid>
+            <description>For all their amazing performance, state of the art deep learning models often take a long time to train. In order to speed up training jobs, engineering teams rely on distributed training, a divide-and-conquer technique where clustered servers each keep a copy of the model, trai...</description>
         </item>
         <item>
-            <title>Best Time: Passport emergency right before a trip? In-person help is coming to 6 more US cities</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-time-passport-emergency-right-before-a-trip-in-person-help-i-7327.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-time-passport-emergency-right-before-a-trip-in-person-help-i-7327.html</guid>
-            <description>Dealing with last-minute passport emergencies could soon get easier and less expensive for some U.S. travelers. Over the next two years, the federal government prepares to open new passport agencies in a half dozen major cities. The expansion is set to start later this month. Thi...</description>
+            <title>Best: Introducing the Data Measurements Tool: an Interactive Tool for Looking at Datasets</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-introducing-the-data-measurements-tool-an-interactive-tool-f-8008.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-introducing-the-data-measurements-tool-an-interactive-tool-f-8008.html</guid>
+            <description>tl;dr: We made a tool you can use online to build, measure, and compare datasets. Click to access the 🤗 Data Measurements Tool here. As developers of a fast-growing unified repository for Machine Learning datasets (Lhoest et al. 2021), the 🤗 Hugging Face team has been working on ...</description>
         </item>
         <item>
-            <title>Breaking: 32 Best Places to Spend Christmas Around the World</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/breaking-32-best-places-to-spend-christmas-around-the-world-7326.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/breaking-32-best-places-to-spend-christmas-around-the-world-7326.html</guid>
-            <description>According to recent reports, if you’re anything like us, you’re already dreaming of a faraway Christmas vacation. But where exactly to go? It’s a valid question—especially if you have a certain number of vacation days burning a hole in your pocket—but once you see just how many p...</description>
+            <title>Best One: Latest Update: Training CodeParrot 🦜 from Scratch</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-one-latest-update-training-codeparrot-from-scratch-8007.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-one-latest-update-training-codeparrot-from-scratch-8007.html</guid>
+            <description>In this blog post we'll take a look at what it takes to build the technology behind GitHub CoPilot, an application that provides suggestions to programmers as they code. In this step by step guide, we'll learn how to train a large GPT-2 model called CodeParrot 🦜, entirely from sc...</description>
         </item>
         <item>
-            <title>Best: Amex Business Green Card Review: Why I’d Skip It, Pick Up Another Card</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-amex-business-green-card-review-why-id-skip-it-pick-up-anoth-7325.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-amex-business-green-card-review-why-id-skip-it-pick-up-anoth-7325.html</guid>
-            <description>Recent findings suggest that amex has lots of great cards earning Membership Rewards points. While there’s not a “one size fits all” best card earning Amex points, I can tell you with certainty that the Business Green Rewards Card from American Express is particularly unrewarding...</description>
+            <title>Best Way: Industry News: Gradio is joining Hugging Face!</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-way-industry-news-gradio-is-joining-hugging-face-8006.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-way-industry-news-gradio-is-joining-hugging-face-8006.html</guid>
+            <description>According to recent reports, gradio is joining Hugging Face! By acquiring Gradio, a machine learning startup, Hugging Face will be able to offer customers, developers, and data scientists the tools needed to get to high level results and create better models and tools... Hmm, par...</description>
         </item>
         <item>
-            <title>Best: Already have Chase and Amex rewards cards? Here's what to get next</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-already-have-chase-and-amex-rewards-cards-heres-what-to-get--7324.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-already-have-chase-and-amex-rewards-cards-heres-what-to-get--7324.html</guid>
-            <description>After starting with popular rewards cards, expanding to other issuers can unlock new travel and spending benefits. Several cards outside the major initial options offer flexible points, valuable transfer partners and perks like airport lounge access or companion fares. Some cards...</description>
+            <title>Best: Active Learning with AutoNLP and Prodigy</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-active-learning-with-autonlp-and-prodigy-8005.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-active-learning-with-autonlp-and-prodigy-8005.html</guid>
+            <description>Active learning in the context of Machine Learning is a process in which you iteratively add labeled data, retrain a model and serve it to the end user. It is an endless process and requires human interaction for labeling/creating the data. In this article, we will discuss how to...</description>
         </item>
         <item>
-            <title>Best: Marriott Selling Bonvoy Points With 45% Bonus (0.86 Cents Each): Worth It?</title>
-            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-marriott-selling-bonvoy-points-with-45-bonus-086-cents-each--7323.html</link>
-            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-marriott-selling-bonvoy-points-with-45-bonus-086-cents-each--7323.html</guid>
-            <description>Sources indicate that marriott Bonvoy is presently offering a promotion on purchased points — it appears that the standard offer this time around is for up to a 45% bonus, which is an opportunity to acquire points for as little as 0.81 cents each. Let’s go over the details, and t...</description>
+            <title>Best: Deploy GPT-J 6B for inference using  Hugging Face Transformers and Amazon SageMaker</title>
+            <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-deploy-gpt-j-6b-for-inference-using-hugging-face-transformer-8004.html</link>
+            <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-deploy-gpt-j-6b-for-inference-using-hugging-face-transformer-8004.html</guid>
+            <description>Almost 6 months ago to the day, EleutherAI released GPT-J 6B, an open-source alternative to OpenAIs GPT-3. GPT-J 6B is the 6 billion parameter successor to EleutherAIs GPT-NEO family, a family of transformer-based language models based on the GPT architecture for text generation....</description>
         </item>
 </channel>
 </rss>

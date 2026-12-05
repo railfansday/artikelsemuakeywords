@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-03T19:46:24.485798",
-  "total_articles": 8033,
+  "generated_at": "2026-12-05T01:14:45.418094",
+  "total_articles": 9074,
   "by_category": {
-    "General": 6525,
-    "AI & Tech": 503,
-    "Hardware & Chips": 205,
-    "Business & Policy": 225,
-    "Gadgets": 436,
-    "EV & Auto": 139
+    "General": 7372,
+    "AI & Tech": 550,
+    "EV & Auto": 166,
+    "Gadgets": 496,
+    "Business & Policy": 269,
+    "Hardware & Chips": 221
   },
   "top_sources": {
-    "Co": 492,
-    "Mashable": 371,
-    "Fool": 249,
-    "Dailymail": 239,
-    "Cbssports": 228,
+    "Co": 615,
+    "Mashable": 396,
+    "Dailymail": 306,
+    "Fool": 299,
+    "Cbssports": 284,
+    "Lifehacker": 222,
+    "Tomsguide": 217,
     "Hugging Face": 208,
-    "Lifehacker": 208,
-    "Tomsguide": 175,
+    "Pcgamer": 163,
+    "WIRED": 160,
     "Tomshardware": 153,
-    "WIRED": 146,
+    "Gamesradar": 143,
     "Moneycrashers": 136,
-    "Gamesradar": 121,
-    "Pcgamer": 113,
-    "Bobvila": 101,
-    "Fourfourtwo": 98
+    "Fourfourtwo": 134,
+    "Electrek": 118
   }
 }

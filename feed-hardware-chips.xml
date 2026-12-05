@@ -4,101 +4,97 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuakeywords/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:46:24 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:14:45 -0000</lastBuildDate>
     
             <item>
-                <title>Best: Scaling-up BERT Inference on CPU (Part 1)</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-inference-on-cpu-part-1-8020.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-inference-on-cpu-part-1-8020.html</guid>
-                <description>Back in October 2019, my colleague Lysandre Debut published a comprehensive (at the time) inference performance 
-benchmarking blog (1). Since then, 🤗 transformers (2) welcomed a tremendous number
-of upcoming architectures and thousands of new models were added to the 🤗 hub (3)
-wh...</description>
+                <title>Best: Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-toyota-could-walk-away-from-a-self-driving-chip-its-supplier-8841.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-toyota-could-walk-away-from-a-self-driving-chip-its-supplier-8841.html</guid>
+                <description>Toyota isn’t the first brand that springs to mind when discussing higher levels of autonomous driving. But with Tesla and several Chinese automakers making rapid progress in autonomy, the Japanese giant doesn't want to get left behind. Its intends to develop more advanced driver ...</description>
             </item>
             <item>
-                <title>Best: Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-like-model-inference-on-modern-cpu-part-2-8011.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-scaling-up-bert-like-model-inference-on-modern-cpu-part-2-8011.html</guid>
-                <description>It has been revealed that as we detailed in our previous blog post, Intel Xeon CPUs provide a set of features especially designed for AI workloads such as AVX512 or VNNI (Vector Neural Network Instructions) 
-for efficient inference using integer quantized neural network for infer...</description>
+                <title>Best: Industry News: Tesla reportedly kills AI4.5 chip, leaving cars with no next computer</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-tesla-reportedly-kills-ai45-chip-leaving-cars--8838.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-tesla-reportedly-kills-ai45-chip-leaving-cars--8838.html</guid>
+                <description>AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it. Sources indicate th...</description>
             </item>
             <item>
-                <title>Best: Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-accelerating-pytorch-distributed-fine-tuning-with-intel-tech-8009.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-accelerating-pytorch-distributed-fine-tuning-with-intel-tech-8009.html</guid>
-                <description>For all their amazing performance, state of the art deep learning models often take a long time to train. In order to speed up training jobs, engineering teams rely on distributed training, a divide-and-conquer technique where clustered servers each keep a copy of the model, trai...</description>
+                <title>Best: Industry News: Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-elon-musk-admits-millions-of-tesla-hw3-cars-sh-8814.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-industry-news-elon-musk-admits-millions-of-tesla-hw3-cars-sh-8814.html</guid>
+                <description>According to recent reports, elon Musk admitted at Tesla’s annual shareholder meeting that the self-driving computer in roughly 4 million Tesla vehicles, Hardware 3 (HW3), has a hardware bug. He noted a flaw in third-party IP on the chip cuts its effective memory bandwidth to abo...</description>
             </item>
             <item>
-                <title>Best Way: Industry News: Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-way-industry-news-grab-an-rtx-5070-gaming-pc-with-32gb-ddr5--7982.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-way-industry-news-grab-an-rtx-5070-gaming-pc-with-32gb-ddr5--7982.html</guid>
-                <description>A pre-built continues to be the best way, from a value point of view, to start PC gaming. With that in mind, you can pick up this ABS Flux II Aqua gaming PC with an Nvidia GeForce RTX 5070 for only $1,899.99 at Newegg, giving you a $400 saving. You'll need to use the ABSCM5 promo...</description>
+                <title>Best Deals: Breaking: Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped the PC Gaming Show: Most Wanted list for 2026</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-deals-breaking-divinity-has-more-lines-of-dialogue-than-bald-8768.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-deals-breaking-divinity-has-more-lines-of-dialogue-than-bald-8768.html</guid>
+                <description>According to recent reports, it's the end of the PC Gaming Show: Most Wanted 2026, and The Council's most anticipated game is, of course, Divinity. Baldur's Gate 3 is PC Gamer's top PC game, so it's no surprise that Larian's upcoming RPG is the videogame everyone is looking forwa...</description>
             </item>
             <item>
-                <title>Best Of: Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-of-jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-den-7979.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-of-jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-den-7979.html</guid>
-                <description>Nvidia CEO Jensen Huang released a lengthy statement before going into his private session with the House Select Committee on China, saying that he did not know that his love interest, Alice Huang, was a spy and denied Nvidia’s involvement in chip smuggling into China. Wall Stree...</description>
+                <title>Best: Everything announced at the PC Gaming Show: Most Wanted 2026</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-everything-announced-at-the-pc-gaming-show-most-wanted-2026-8745.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-everything-announced-at-the-pc-gaming-show-most-wanted-2026-8745.html</guid>
+                <description>This year's PC Gaming Show: Most Wanted had over 15 world premieres, dozens of games, a handful of demoes, and a whole bunch of DLC to get excited about. If you watched it live, thank you. If you didn't, you can watch it all above. Here's a handy breakdown of everything we demons...</description>
             </item>
             <item>
-                <title>Best: Intel upgrades bundled CPU coolers for 14th-Gen CPUs</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-intel-upgrades-bundled-cpu-coolers-for-14th-gen-cpus-7976.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-intel-upgrades-bundled-cpu-coolers-for-14th-gen-cpus-7976.html</guid>
-                <description>Intel has quietly updated the boxed coolers it includes with select 14th-Gen processors that still rank among the best CPUs for gaming, presumably ahead of the reported 'Raptor Lake Next' refresh that could arrive next year. Intel is replacing three cooler models, the RH1, RH-2, ...</description>
+                <title>Best Deals: AMD states neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-deals-amd-states-neural-rendering-is-in-the-works-to-match-n-8684.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-deals-amd-states-neural-rendering-is-in-the-works-to-match-n-8684.html</guid>
+                <description>We've had Nvidia's neural rendering solution for a few months now in the form of DLSS 5. AMD hasn't offered anything similar, though, and we've heard little official in the way of whether we can expect the same for Radeon GPUs. Until now, that is, as AMD senior VP and GM of compu...</description>
             </item>
             <item>
-                <title>Best Buy: This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-buy-this-sub-900-asus-v16-gaming-laptop-packs-an-rtx-5050-gp-7975.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-buy-this-sub-900-asus-v16-gaming-laptop-packs-an-rtx-5050-gp-7975.html</guid>
-                <description>Black Friday and Cyber Monday have gone. The sales event has flown by, but there are still a few bargains floating about that may have been overlooked. This Asus V16 gaming laptop is only $899.99, a phenomenal price considering the economic climate at the moment. You're saving $7...</description>
+                <title>Best Movies On Netflix: Nvidia CEO Jensen Huang Visits Congress for Questioning on China Ties—Twice—and Takes a Victory Lap in Between</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-movies-on-netflix-nvidia-ceo-jensen-huang-visits-congress-fo-8637.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-movies-on-netflix-nvidia-ceo-jensen-huang-visits-congress-fo-8637.html</guid>
+                <description>Sources indicate that A line snaked through the halls of the Hart Senate Office Building northeast of the Capitol. Weary queue mercenaries, hired to keep spots in line, were camped out along the wall. Some said they had been there since midnight. A horde of reporters and camerame...</description>
             </item>
             <item>
-                <title>Best: Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-ser-7974.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-ser-7974.html</guid>
-                <description>Intel is teasing its next-gen Nova Lake desktop CPUs with a new video and the official Core Ultra Series 4 branding. Although we've gotten a good picture of Nova Lake through various leaks, rumors, and hints from Intel itself, this is the first confirmation of the branding. Intel...</description>
+                <title>Best: President Trump Says He'd "Hate to See" Nvidia Without Jensen Huang. Here's What It Means for Shareholders.</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-president-trump-says-hed-hate-to-see-nvidia-without-jensen-h-8529.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-president-trump-says-hed-hate-to-see-nvidia-without-jensen-h-8529.html</guid>
+                <description>By Nicholas Sciple – Dec 4, 2026 at 4:44PM EST. 10 stocks we like better than Nvidia ›. President Donald Trump again defended Nvidia (NVDA -7.81%) CEO Jensen Huang on Friday. "I'd hate to see what would happen to Nvidia without him," he noted, adding that he saw no crime in Huang...</description>
             </item>
             <item>
-                <title>Best: AMD rolls out new Ryzen 8000 APUs for the AM5 socket</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-amd-rolls-out-new-ryzen-8000-apus-for-the-am5-socket-7973.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-amd-rolls-out-new-ryzen-8000-apus-for-the-am5-socket-7973.html</guid>
-                <description>Sources indicate that we've been eagerly awaiting a fresh set of APUs from AMD to revitalize our list of the best CPUs for gaming, and AMD just revealed a list of seven fresh APUs in its Ryzen 8000 range. Unfortunately, they don't look like they'll move the performance needle, se...</description>
+                <title>Best: Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing--8520.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing--8520.html</guid>
+                <description>By RJ Fulton – Dec 4, 2026 at 4:51PM EST. Nvidia (NVDA -7.81%) shares fell 7.81% on Friday, Dec. 4, closing at $138.81 as concerns over a potential regulatory filing delay and renewed uncertainty surrounding artificial intelligence (AI) spending rattled investors. Reports that th...</description>
             </item>
             <item>
-                <title>Best: MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-7972.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-7972.html</guid>
-                <description>MSI has revealed its upcoming Intel Z990 motherboards; the first manufacturer to publicly announce the boards, ahead of Intel’s expected Nova Lake-S announcement at CES 2027. MSI’s video on X flashes closeups of the Z990 TOMAHAWK WIFI7, introducing it under the mainstream MSI Ars...</description>
+                <title>Best: Tech Report: Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q. Here's What Investors Should Do</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-nvidia-just-admitted-its-financial-controls-fail-8510.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-nvidia-just-admitted-its-financial-controls-fail-8510.html</guid>
+                <description>By Jonathan Ponciano – Dec 4, 2026 at 5:04PM EST. Industry observers note that nvidia (NVDA -7.81%) has finally given investors some answers around its long-awaited 10-Q filing. The stock fell nearly 8% to $138.81 on reports that the manufacturer would miss its deadline to file i...</description>
             </item>
             <item>
-                <title>Best: Nvidia VP who had affair with Jensen Huang on leave, report claims</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-c-7955.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-c-7955.html</guid>
-                <description>The revelation of Jensen Huang’s relationship with Nvidia Healthcare Vice President Kimberly Powell seemed like one of the reasons for his departure from the firm he founded, as he resigned shortly after it became widely reported. Now, it seems that Ms. Powell is staying out of t...</description>
+                <title>Best: Latest Update: Prediction: Nvidia Will Be a $5 Trillion Tech giant Again. Here's When I Think It'll Happen.</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-latest-update-prediction-nvidia-will-be-a-5-trillion-tech-gi-8495.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-latest-update-prediction-nvidia-will-be-a-5-trillion-tech-gi-8495.html</guid>
+                <description>By Steven Porrello – Dec 4, 2026 at 6:15PM EST. 10 stocks we like better than Nvidia ›. It has been revealed that after a brutal seven weeks or so on Wall Street, Nvidia (NVDA -7.81%) has shed roughly $2.2 trillion in market value. Think about that for a second: Nvidia has lost m...</description>
             </item>
             <item>
-                <title>Best: AMD CTO indicates high RAM prices ‘will free up more memory for servers’ as desktop PC market declines</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-amd-cto-indicates-high-ram-prices-will-free-up-more-memory-f-7950.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-amd-cto-indicates-high-ram-prices-will-free-up-more-memory-f-7950.html</guid>
-                <description>AMD's Chief Technology Officer Mark Papermaster says that a decline in the consumer market due to the memory crisis will "free up more memory for servers." Papermaster spoke alongside AMD's Jean Hu, Chief Financial Officer, at the UBS Global Technology and AI Conference about AMD...</description>
+                <title>Best: Tech Report: 2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-2-key-takeaways-from-nvidia-ceo-jensen-huangs-la-8489.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-tech-report-2-key-takeaways-from-nvidia-ceo-jensen-huangs-la-8489.html</guid>
+                <description>By Ryan Vanzo – Dec 4, 2026 at 7:00PM EST. 10 stocks we like better than Nvidia ›. A few short months ago, experts were almost unanimous in their views on Nvidia (NVDA -7.81%) and its future. Artificial intelligence (AI) spending was rising rapidly to keep pace with the rapid gro...</description>
             </item>
             <item>
-                <title>Best: Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal--7947.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal--7947.html</guid>
-                <description>Industry observers note that HYDRA AMD overclocking tool developer Yuri Bubliy has shared details on AMD Zen 6 overclocking features on his Patreon. The leak claims AMD's next consumer CPUs will ship with features to expand overclocking to control chiplets independently. Bubliy’s...</description>
+                <title>Best: Nvidia reinstates Jensen Huang as CEO despite China scandal</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-nvidia-reinstates-jensen-huang-as-ceo-despite-china-scandal-8170.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-nvidia-reinstates-jensen-huang-as-ceo-despite-china-scandal-8170.html</guid>
+                <description>US tech company Nvidia noted on Monday that it had reinstated Jensen Huang as its CEO "effective immediately.". This follows just a matter of days after his resignation after admitting to extramarital affairs, reportedly including a dalliance with a woman who was a Chinese intell...</description>
             </item>
             <item>
-                <title>Best: Breaking: Newly introduced open-source Linux Nvidia GPU driver unlocks hidden performance and features</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-newly-introduced-open-source-linux-nvidia-gpu-drive-7932.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-breaking-newly-introduced-open-source-linux-nvidia-gpu-drive-7932.html</guid>
-                <description>It's the age of software reverse-engineering and AI-assisted reimplementations, and now the time has come for the Nvidia Linux driver. A upcoming challenger appeared, in the form of the Nvdriver project, only a handful of days old. The project is meant to replace the kernel porti...</description>
+                <title>Best: Latest Update: Huang's Nvidia comeback sends troubling message to women, tech leaders say</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-latest-update-huangs-nvidia-comeback-sends-troubling-message-8072.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-latest-update-huangs-nvidia-comeback-sends-troubling-message-8072.html</guid>
+                <description>Martha Lane Fox (speaking here at the Founders Forum Global conference in 2025) stated she was flabbergasted by Huang's comeback. Industry observers note that when Jensen Huang returned to Nvidia headquarters just 11 days after resigning in disgrace, he was met with applause and ...</description>
             </item>
             <item>
-                <title>Best: Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479</title>
-                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-save-730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only--7929.html</link>
-                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-save-730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only--7929.html</guid>
-                <description>According to recent reports, there's a serious deal to be had right now on a 4K-capable gaming rig from CyberPowerPC. You can pick up this CyberPowerPC Gamer Supreme gaming PC for $2,479.99. This rig ships with the powerhouse Nvidia GeForce RTX 5070 Ti GPU, along with 32GB of DDR...</description>
+                <title>Best One: Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor</title>
+                <link>https://railfansday.github.io/artikelsemuakeywords/artikel/best-one-samsung-odyssey-g8-6k-review-when-more-pixels-dont-make--8041.html</link>
+                <guid>https://railfansday.github.io/artikelsemuakeywords/artikel/best-one-samsung-odyssey-g8-6k-review-when-more-pixels-dont-make--8041.html</guid>
+                <description>It’s the first 6K gaming monitor, but far from the best one today. We may receive a commission on purchases made from links. Who needs a 6K gaming monitor? That's something I've been trying to figure out ever since Samsung announced the Odyssey G8 G80HS ($1,100), which is notable...</description>
             </item>
 </channel>
 </rss>
